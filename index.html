@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — AWS UG APP</title>
+  <meta name="description" content="Privacy Policy for AWS UG APP - AWS User Group Application">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Privacy Policy — <span class="app">AWS UG APP</span></h1>
+      <p class="muted">Effective date: August 12, 2025</p>
+    </header>
+
+    <section>
+      <h2>1. What We Access</h2>
+      <p><strong>AWS UG APP</strong> requests access to your <strong>camera</strong> solely to scan QR codes for
+        event
+        check-ins and user authentication within AWS User Group events.</p>
+    </section>
+
+    <section>
+      <h2>2. How We Use the Camera</h2>
+      <p>Camera input is used exclusively for QR code scanning functionality to facilitate event check-ins and
+        user
+        verification at AWS User Group meetings and events. The camera is not accessed in the background and is
+        only
+        activated when you choose to scan a QR code.</p>
+    </section>
+
+    <section>
+      <h2>3. Your Choices</h2>
+      <p>You can deny camera permission and still use most features of the AWS UG APP. However, QR code scanning
+        for
+        event check-ins will not be available. You can revoke camera permission at any time in your device
+        settings.</p>
+    </section>
+
+    <section>
+      <h2>4. Contact</h2>
+      <p>Email: <a href="mailto:ronald.fabian.tech@gmail.com">ronald.fabian.tech@gmail.com
+        </a><br>
+        Name: Ronald Fabian Garcia<br>
+        Address: Lima, Peru</p>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> AWS User Group App. All rights reserved.</p>
+    </footer>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Simple placeholder replace if user adds ?app=MyAppName to the URL
+    const params = new URLSearchParams(window.location.search);
+    const app = params.get('app');
+    if (app) {
+      document.title = `Privacy Policy — ${app}`;
+      document.querySelectorAll('.app').forEach(n => n.textContent = app);
+    }
+  </script>
+</body>
+
+</html>
